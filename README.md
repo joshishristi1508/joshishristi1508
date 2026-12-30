@@ -36,6 +36,7 @@ I am a **B.Tech Computer Science and Engineering** graduate passionate about bui
 ### 📌 Featured Project
 -### 📌 Featured Projects
 - **[QuickBite – Login & Signup](https://github.com/YOUR-USERNAME/quickbite-login-signup)** – A responsive food-delivery authentication UI built with **React.js** featuring Login and Signup forms with clean component structure and interactive state handling.
+- - **[QuickBite – Online Food Delivery Website](https://github.com/joshishristi1508/quickbite-login-signup)** – Built with React 18, Vite, Redux Toolkit, Tailwind CSS & React Toastify.
 <!--
 **joshishristi1508/joshishristi1508** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
